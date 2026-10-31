@@ -1,7 +1,7 @@
 # Craft checklist
 
 **Card content (check first):**
-- Write the question the card answers and the action it leads to, for example "Who needs help to answer faster?".
+- Write the one question the card answers and the action it leads to.
 - List 4–6 candidate metrics. Keep the 2–3 that answer the question. Prefer rates and medians to raw totals.
 - Give each number a comparison: previous period, team median, or target. A number with no comparison is decoration.
 - Every chart mark needs a named measure, a shared scale, and a label. No per-row tracks or sliders without an axis, no single-line sparklines with no values, and no mark that repeats the number beside it.
