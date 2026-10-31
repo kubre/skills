@@ -1,29 +1,35 @@
 ---
 name: design-refinement
-description: Refine an existing UI so it looks calm, clean, and easy on the eyes — type hierarchy, radius, icons, colour, charts, tables, states, dark mode, small screens. Use when asked to polish a screen, make it look better, or fix complaints about fonts, radius, icons, or hierarchy.
+description: Refine the UI that one pull request adds or changes, so it looks calm, clear, and consistent with the rest of the app. Use when asked to polish a PR's screens, make a PR's UI look better, or fix complaints about fonts, radius, icons, hierarchy, or unhelpful cards and charts in a PR.
 ---
 
-# Design refinement
+# Design refinement (PR scope)
 
-Refine what exists. Do not redesign the product. Work from screenshots of the real app, critique them yourself, fix in batches, and grade with the `council` skill.
+Make the screens in one PR look finished and consistent with the app around them. Do not restyle the app.
+
+## Scope
+
+1. **PR:** a PR number, or the current branch. Rebase on origin main.
+2. **Surfaces:** map each changed UI file to its route and states (main view, dialog, drawer, menu, empty, error, loading). This list is the scope.
+3. **Neighbours:** one or two existing screens of the same kind. They set the standard.
+4. **Widths:** desktop, light and dark. Phone only if the PR changes responsive code or the user asks.
 
 ## Rules
 
-- Keep the brand: font, colours, and voice stay. Tune within them.
-- Keep user settings and product behaviour. Do not remove a feature to make a screenshot look better.
-- Shared components affect other screens: change them in a backward-compatible way, or leave them out and say so.
+- Change only the diff's files and the components they own. Shared components, tokens, and the shell go under "Not included", unless the user approves.
+- Use existing components and tokens.
+- Keep the brand colour, logo, font, and product behaviour.
 - For charts, read the `dataviz` skill first.
 
 ## Loop
 
-1. **Notes:** goal, finish line (for example "council ≥ 9 on every set, light and dark"), a list of surfaces, and a score log.
-2. **Surfaces:** the main screen, then drawers, dialogs, tooltips, menus, edit modes, empty and error states, tablet and phone widths.
-3. **Capture:** light and dark, one prefix per round (`before-`, `r1-`, …). Use the T3 browser; see `references/capture.md`.
-4. **Self-critique:** open every shot and go through `references/craft.md`. Write the top problems before anyone else sees the shots.
-5. **Fix** 5–10 problems per round, worst first. Reshoot. Check the other theme and widths for regressions.
-6. **Grade** with `council` (design rubric). Tell auditors what the shots cannot show, such as hover-only controls, user settings, and data size.
-7. **Repeat** until the finish line, then grade the final version once more.
+1. **Content:** for each new or changed card, do the content check in `references/craft.md` before any styling.
+2. **Before:** capture the PR head (`references/capture.md`). Log the capture time.
+3. **Baseline:** `council` (design rubric) grades the before shots and the neighbour shots. Its top problems are round 1.
+4. **Fix** the confirmed problems, worst first. Reshoot only what changed.
+5. **Show** before/after pairs in the thread after each round.
+6. **Grade** the pairs. Bar: 9/10 per surface, consistent with the neighbours, visibly better. Stop at the bar or at 3 rounds.
 
 ## Ship
 
-One PR with before/after images, changes in plain words by area, changes outside the screen, and what is not included. Then a code review with `council`.
+Push to the same PR. PR body: before/after pairs, changes in plain words, "Not included" with reasons. Then a code audit with `council`.

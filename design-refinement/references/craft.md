@@ -1,5 +1,13 @@
 # Craft checklist
 
+**Card content (check first):**
+- Write the question the card answers and the action it leads to, for example "Who needs help to answer faster?".
+- List 4–6 candidate metrics. Keep the 2–3 that answer the question. Prefer rates and medians to raw totals.
+- Give each number a comparison: previous period, team median, or target. A number with no comparison is decoration.
+- Every chart mark needs a named measure, a shared scale, and a label. No per-row tracks or sliders without an axis, no single-line sparklines with no values, and no mark that repeats the number beside it.
+- If one value per row is enough, show the number, plus an inline bar in its own column if it helps to compare rows.
+- If no mark meets these rules, use plain numbers.
+
 **Type:** few sizes, clear steps (page title > section title > body > meta). Weight and colour carry hierarchy, not size alone. Sentence case. Numbers right-aligned and tabular where they are compared.
 
 **Shape:** one radius scale (larger for panels, smaller for controls). Light borders, few shadows, few nested boxes, no dividers that do not separate anything.
