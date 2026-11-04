@@ -1,6 +1,6 @@
 # Rubrics
 
-**Design:** score per set and theme. Type hierarchy, spacing and alignment, consistent radius and icons, quiet chrome, colour and contrast, readable charts and tables, empty and error states, narrow layouts, plain copy.
+**Design:** score per set and theme. Type hierarchy, spacing and alignment, consistent radius and icons, quiet chrome, colour and contrast, readable charts and tables, empty and error states, narrow layouts, plain copy. If the calling skill gives its own categories, use those.
 
 **Code:** "no defects" or findings with file:line, failure scenario, fix. Correctness, regressions (accessibility, behaviour, theming), shared code that breaks other callers, dead or unnecessary code, claims the diff does not support, breaches of repo rules. No heavy jobs for the auditor.
 

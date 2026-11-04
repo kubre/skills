@@ -12,6 +12,14 @@ Use the T3 browser by default. It runs with the user's profile, so sign-in is al
 
 Use the T3 browser also to inspect: read computed styles and sizes with `preview_evaluate` when a shot alone does not explain a problem.
 
+## References
+
+Copy each reference screenshot from the user to `shots/` as `ref-<product>-<theme>-<surface>.png`. Capture the PR shots at a similar width, theme, and crop. Use the same reference files in every round.
+
+## Annotated pairs
+
+Put the before and after shots side by side in one HTML page. Put a numbered marker on each change and one legend line per marker under the pair. Check it with `html_preview`, then show the same HTML with `html_render`. `html_preview` saves a PNG; copy it to `shots/` as `annotated-r<round>-<theme>-<surface>.png` and add it to the PR body with the other shots.
+
 ## Batch script (optional)
 
 For many surfaces over many rounds, `scripts/shot.mjs` (Playwright) captures every element with a block attribute in one command. It needs a saved sign-in state (`state.json`). See the variables at the top of the script.

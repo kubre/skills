@@ -10,7 +10,7 @@ Two auditors review the same brief on their own. You check every finding against
 ## Auditors
 
 - **Sol:** `gpt-6.1-sol`, medium reasoning, through `delegate_task` with `runtimeMode: "auto"`. Find the provider instance that serves it with `orchestrator_capabilities`. A new task every round.
-- **Fable:** the Agent tool with `model: "fable"`, in the background.
+- **Fable:** in T3 Code, `delegate_task` with the Fable model on the Claude instance (find it with `orchestrator_capabilities`). Elsewhere, the Agent tool with `model: "fable"`, in the background. If Fable is not available, say so; do not use another model.
 
 Start both in one message. Both run on the first and last rounds. In long loops, Fable can run every second round.
 
@@ -25,6 +25,8 @@ One brief per round, the same for both auditors (template: `references/brief.md`
 - Return shape: scores, findings with evidence, yes or no against the bar, a word limit.
 
 Keep it neutral. Do not give your conclusion or ask them to confirm a theory.
+
+**Hidden bar:** when the calling skill asks for it, write "Bar: not shared", omit the yes-or-no question, and apply the bar yourself.
 
 ## Verify
 
