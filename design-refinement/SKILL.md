@@ -1,6 +1,6 @@
 ---
 name: design-refinement
-description: Refine the UI that one pull request adds or changes, so it looks calm, clear, and consistent with the rest of the app. Use when asked to polish a PR's screens, make a PR's UI look better, or fix complaints about fonts, radius, icons, hierarchy, or unhelpful cards and charts in a PR.
+description: Refine the UI that one pull request adds or changes, so it looks calm, clear, and consistent with the rest of the app. Use when asked to polish a PR's screens, make a PR's UI look better, or fix complaints about fonts, alignment, spacing, radius, icons, hierarchy, or unhelpful cards and charts in a PR.
 ---
 
 # Design refinement (PR scope)
@@ -25,15 +25,15 @@ Make the screens in one PR look finished and consistent with the app around them
 
 ## Grading
 
-- **Categories:** typography, hierarchy, spacing and density, colour and contrast, iconography, consistency, clarity (copy and affordance), states. The auditors score each category 1–10 for the before shots, the current shots, and each reference, in the same round. If no shot shows a category, the auditor writes "not assessed". Compare with a reference only in the categories that both show.
+- **Categories:** typography, hierarchy, layout (spacing, alignment, density), colour and contrast, iconography, consistency, clarity (copy and affordance), states. The auditors score each category 1–10 for the before shots, the current shots, and each reference, in the same round. If no shot shows a category, the auditor writes "not assessed". Compare with a reference only in the categories that both show.
 - **Score:** the lowest category, per auditor.
 - **Bar:** 9 or more in every assessed category from every auditor, and higher than each reference in every shared category in the same round. Reference scores change between rounds, so compare inside one round only.
-- **Measure first:** check what a program can measure (contrast ratios, font loading, sizes) with `preview_evaluate`. Auditors judge the rest.
+- **Measure first:** check what a program can measure (contrast ratios, font loading, sizes, and the layout values in `references/craft.md`: edges, centre lines, gaps, radii, control heights) with `preview_evaluate`. A measured defect goes into round 1 without an auditor. Auditors judge the rest.
 - **Brief:** give the categories and shot names. Do not give the bar, the target, or earlier scores. Use the council's hidden-bar brief and apply the bar yourself.
 
 ## Loop
 
-1. **Content:** for each new or changed card, do the content check in `references/craft.md` before any styling.
+1. **Content:** for each new or changed card, do the content check in `references/craft.md` before any styling. For each new or changed string, do the copy check there. Remove what is not necessary before you style what stays.
 2. **Before:** capture the PR head (`references/capture.md`) and prepare the references. Log the capture time.
 3. **Baseline:** `council` grades the before, neighbour, and reference shots. The lowest categories and the top problems are round 1.
 4. **Fix** the confirmed problems, worst first. Reshoot only what changed.
