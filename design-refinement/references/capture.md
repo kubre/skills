@@ -6,8 +6,8 @@ Use the T3 browser by default. It runs with the user's profile, so sign-in is al
 2. Theme: `preview_set_appearance` only sets `prefers-color-scheme`. If the app stores its own theme (for example `localStorage.theme`), set that with `preview_evaluate` and reload.
 3. Width: `preview_resize` with a preset (`ipad-air`, `iphone-12-pro`) or a freeform width. Confirm with `innerWidth` in `preview_evaluate`.
 4. Hide dev overlays and toasts once per load: inject a style with `preview_evaluate` (for example `nextjs-portal, [data-sonner-toaster] { display: none !important }`).
-5. `preview_snapshot` with `save: true` captures the viewport only; a `locator` does not crop. To shoot one card, scroll it to the top with `preview_evaluate` (`el.scrollIntoView({block: "start"})`), then snapshot. Each snapshot also returns about 10 KB of accessibility tree, so keep the set small or use the batch script for large sets.
-6. For drawers, dialogs, menus and tooltips: `preview_click` or `preview_hover`, snapshot, `preview_press` Escape.
+5. `preview_snapshot` with `save: true` captures the viewport only. To shoot one card, scroll it to the top with `preview_evaluate` (`el.scrollIntoView({block: "start"})`), then snapshot. Each snapshot also returns the accessibility tree (up to about 20 KB), so keep the set small or use the batch script for large sets.
+6. For drawers, dialogs, menus and tooltips: `preview_act` with `action: "click"` or `"hover"`, snapshot, then `action: "press"` with `key: "Escape"`.
 7. `preview_snapshot` saves to a generated path (`screenshotPath`). Copy each file to the scratch `shots/` folder as `<prefix>-<theme>-<surface>.png` so auditors can open it by name.
 
 Use the T3 browser also to inspect: read computed styles and sizes with `preview_evaluate` when a shot alone does not explain a problem.

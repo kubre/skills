@@ -24,4 +24,4 @@ Return:
 Under <N> words.
 ```
 
-For Fable, say "open the files with the Read tool". List file names; do not make auditors list directories.
+For Opus, say "open the files with the Read tool". List file names; do not make auditors list directories.

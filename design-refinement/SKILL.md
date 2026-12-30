@@ -25,10 +25,10 @@ Make the screens in one PR look finished and consistent with the app around them
 
 ## Grading
 
-- **Categories:** typography, hierarchy, layout (spacing, alignment, density), colour and contrast, iconography, consistency, clarity (copy and affordance), states. The auditors score each category 1–10 for the before shots, the current shots, and each reference, in the same round. If no shot shows a category, the auditor writes "not assessed". Compare with a reference only in the categories that both show.
-- **Score:** the lowest category, per auditor.
-- **Bar:** 9 or more in every assessed category from every auditor, and higher than each reference in every shared category in the same round. Reference scores change between rounds, so compare inside one round only.
-- **Measure first:** check what a program can measure (contrast ratios, font loading, sizes, and the layout values in `references/craft.md`: edges, centre lines, gaps, radii, control heights) with `preview_evaluate`. A measured defect goes into round 1 without an auditor. Auditors judge the rest.
+- **Categories:** typography, hierarchy, layout (spacing, alignment, density), colour and contrast, iconography, consistency, clarity (copy and affordance), states. The auditor scores each category 1–10 for the before shots, the current shots, and each reference, in the same round. If no shot shows a category, the auditor writes "not assessed". Compare with a reference only in the categories that both show.
+- **Score:** the lowest category.
+- **Bar:** 9 or more in every assessed category, and higher than each reference in every shared category in the same round. Reference scores change between rounds, so compare inside one round only.
+- **Measure first:** check what a program can measure (contrast ratios, font loading, sizes, and the layout values in `references/craft.md`: edges, centre lines, gaps, radii, control heights) with `preview_evaluate`. A measured defect goes into round 1 without an auditor. The auditor judges the rest.
 - **Brief:** give the categories and shot names. Do not give the bar, the target, or earlier scores. Use the council's hidden-bar brief and apply the bar yourself.
 
 ## Loop
@@ -45,7 +45,7 @@ Make the screens in one PR look finished and consistent with the app around them
 
 Push to the same PR. PR body:
 - Annotated before/after pairs and the changes in plain words.
-- A table of auditor scores per round (lowest category; "not run" where an auditor did not run).
+- A table of the auditor's score per round (lowest category).
 - The last round's table of this PR against each reference.
 - Declined findings and owner decisions, each with a reason.
 - "Not included" with reasons.
