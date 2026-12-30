@@ -26,7 +26,7 @@ ln -s "$PWD/skills/council" ~/.claude/skills/council
 ## Requirements
 
 - **council:** an Opus and an Astra model. In T3 Code it uses `delegate_task`. From Codex without T3 Code it uses the `claude` CLI.
-- **review-pr:** the GitHub CLI, signed in. It posts its review to GitHub unless you tell it not to. For rules you want to keep private, write them in `~/.agents/review-pr.local.md`.
+- **review-pr:** the GitHub CLI, signed in, plus `curl` and `file` for the screenshot script. It posts its review to GitHub unless you tell it not to. For rules you want to keep private, write them in `~/.agents/review-pr.local.md`.
 - **design-refinement:** the T3 Code browser, and a `dataviz` skill for charts, which is not included here. The optional capture script needs Playwright and a saved browser sign-in state.
 
 ## License

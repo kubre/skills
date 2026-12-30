@@ -25,10 +25,15 @@ if [ -z "$addresses" ]; then
 fi
 
 index=0
+failed=0
 while IFS= read -r address; do
   index=$((index + 1))
   target="$directory/image-$index"
-  curl --silent --show-error --fail --location --output "$target" "$address"
+  if ! curl --silent --show-error --fail --location --output "$target" "$address"; then
+    echo "image $index could not be downloaded" >&2
+    failed=1
+    continue
+  fi
   case "$(file --brief --mime-type "$target")" in
     image/png) extension=png ;;
     image/jpeg) extension=jpg ;;
@@ -39,3 +44,5 @@ while IFS= read -r address; do
   mv "$target" "$target.$extension"
   echo "$target.$extension"
 done <<< "$addresses"
+
+exit "$failed"

@@ -13,7 +13,7 @@ Pick the auditor from the model that runs this skill:
 - **You are Opus:** the auditor is Astra, `gpt-6.3-astra`, medium reasoning, through `delegate_task`. Find the provider instance that serves it with `orchestrator_capabilities`.
 - **You are Astra:** the auditor is Opus, `claude-opus-5-6`. In T3 Code, `delegate_task` on the Claude instance (find it with `orchestrator_capabilities`). Elsewhere, `claude -p --model claude-opus-5-6`.
 
-If the auditor model is not available, say so; do not use another model. Start a new task every round. Later rounds check only the fixes and the findings from earlier rounds.
+If the auditor model is not available, say so; do not use another model. Start a new task every round. Later rounds check only the fixes and the findings from earlier rounds, unless the calling skill asks for full scores in every round.
 
 ## Brief
 
