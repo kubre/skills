@@ -21,7 +21,6 @@ Make the screens in one PR look finished and consistent with the app around them
 - Use existing components and tokens.
 - Keep the brand colour, logo, font, and product behaviour.
 - Keep colour that has a meaning: brand, status, primary actions. A grayscale result is a regression.
-- For charts, read the `dataviz` skill first.
 
 ## Grading
 
